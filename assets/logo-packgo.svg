@@ -1,0 +1,20 @@
+<svg width="360" height="90" viewBox="0 0 360 90" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="logoTitle logoDesc">
+  <title id="logoTitle">Pack&Go</title>
+  <desc id="logoDesc">Logo texte Pack&Go en bleu et orange</desc>
+  <defs>
+    <linearGradient id="blueGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0B4FA3"/>
+      <stop offset="100%" stop-color="#148FE2"/>
+    </linearGradient>
+    <linearGradient id="orangeGrad" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FF8A00"/>
+      <stop offset="100%" stop-color="#E65C00"/>
+    </linearGradient>
+  </defs>
+
+  <path d="M22 64C79 20 208 13 336 42" stroke="url(#orangeGrad)" stroke-width="8" stroke-linecap="round" opacity="0.95"/>
+  <path d="M30 73C126 88 244 86 338 66" stroke="url(#blueGrad)" stroke-width="6" stroke-linecap="round" opacity="0.9"/>
+
+  <text x="18" y="60" font-family="Inter, Arial, sans-serif" font-size="68" font-style="italic" font-weight="800" fill="url(#blueGrad)">pack</text>
+  <text x="180" y="60" font-family="Inter, Arial, sans-serif" font-size="68" font-style="italic" font-weight="800" fill="url(#orangeGrad)">&amp;go</text>
+</svg>

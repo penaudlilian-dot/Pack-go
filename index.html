@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pack&Go | Logistique e-commerce</title>
+    <meta
+      name="description"
+      content="Pack&Go prend en charge la réception, le stockage, la préparation, l’emballage et l’expédition de vos commandes. Une solution simple, fiable et adaptée pour les entreprises e-commerce."
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="hero" id="accueil">
+      <nav class="nav container">
+        <a class="logo" href="#accueil" aria-label="Pack&Go - Accueil">
+          <img
+            src="assets/logo-packgo.svg?v=2"
+            alt="Logo Pack&Go"
+            id="brand-logo"
+            width="230"
+            height="58"
+          />
+          <span class="logo-fallback" id="logo-fallback">Pack<span>&amp;go</span></span>
+        </a>
+        <ul>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#apropos">À propos</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="hero-content container">
+        <p class="kicker">Logistique e-commerce</p>
+        <h1>Votre partenaire logistique pour vos commandes en ligne.</h1>
+        <p>
+          Pack&Go prend en charge la réception, le stockage, la préparation,
+          l’emballage et l’expédition de vos commandes. Une solution simple,
+          fiable et adaptée pour les entreprises e-commerce.
+        </p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#contact" id="devis-btn">Demander un devis</a>
+          <a class="btn btn-secondary" href="#services">Nos services</a>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="section container" id="services">
+        <h2>Nos services</h2>
+        <div class="grid">
+          <article class="card">
+            <h3>Réception et contrôle</h3>
+            <p>
+              Nous réceptionnons vos marchandises, contrôlons les références et
+              assurons un suivi précis dès l’arrivée en entrepôt.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Stockage intelligent</h3>
+            <p>
+              Vos produits sont stockés de manière sécurisée avec une gestion
+              optimisée pour accélérer la préparation des commandes.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Préparation et expédition</h3>
+            <p>
+              Picking, emballage soigné et expédition rapide pour offrir une
+              expérience de livraison fiable à vos clients.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="section section-alt" id="apropos">
+        <div class="container two-cols">
+          <div>
+            <h2>Pourquoi choisir Pack&Go ?</h2>
+            <p>
+              Nous accompagnons les entreprises e-commerce avec une logistique
+              externalisée claire, réactive et adaptée à leurs volumes.
+            </p>
+            <ul class="checks">
+              <li>Gestion complète de la chaîne logistique</li>
+              <li>Suivi fiable des commandes</li>
+              <li>Solution flexible pour petites et moyennes boutiques</li>
+            </ul>
+          </div>
+          <aside class="highlight">
+            <p class="big">+2 500</p>
+            <p>commandes traitées chaque semaine</p>
+            <p class="big">98%</p>
+            <p>de clients satisfaits</p>
+          </aside>
+        </div>
+      </section>
+
+      <section class="section container" id="contact">
+        <h2>Contact</h2>
+        <p>Parlez-nous de votre projet et recevez un devis personnalisé.</p>
+        <form class="contact-form" id="quote-form" action="#" method="post">
+          <label>
+            Nom
+            <input id="name" type="text" name="name" placeholder="Votre nom" required />
+          </label>
+          <label>
+            Email
+            <input
+              id="email"
+              type="email"
+              name="email"
+              placeholder="vous@exemple.com"
+              required
+            />
+          </label>
+          <label>
+            Message
+            <textarea
+              id="message"
+              name="message"
+              rows="4"
+              placeholder="Décrivez votre besoin"
+              required
+            ></textarea>
+          </label>
+          <button class="btn btn-primary" type="submit">Envoyer ma demande de devis</button>
+        </form>
+        <p id="form-feedback" class="form-feedback" aria-live="polite"></p>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <div class="container footer-inner">
+        <p>© <span id="year"></span> Pack&Go. Tous droits réservés.</p>
+        <p>contact@packandgo.fr • 01 23 45 67 89</p>
+      </div>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
